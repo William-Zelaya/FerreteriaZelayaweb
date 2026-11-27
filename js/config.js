@@ -15,9 +15,8 @@ window.CONFIG = {
   direccion: 'Polígono 18, San Sebastián Salitrillo, Santa Ana, El Salvador',
   horario: 'Domingo a viernes, 7:00 a.m. a 5:00 p.m.',
 
-  // IMPORTANTE: dejar vacío hasta publicar la página.
- // Después de publicar, colocar aquí la URL pública definitiva.
-  sitioUrl: '',
+  // URL pública definitiva (Vercel). El generador de QR la precarga automáticamente.
+  sitioUrl: 'https://ferreteria-zelaya.vercel.app/',
 
   mapsQuery: 'Polígono 18, San Sebastián Salitrillo, Santa Ana, El Salvador',
 
