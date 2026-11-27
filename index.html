@@ -33,7 +33,6 @@
           <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
           <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
           <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-          <li class="nav-item"><a class="nav-link" href="#qr">Código QR</a></li>
         </ul>
         <a id="navWhatsapp" class="btn btn-danger btn-sm ms-lg-3 nav-wa" href="#">
           <i class="bi bi-whatsapp"></i> WhatsApp
@@ -89,7 +88,7 @@
 
         <p class="product-note reveal">
           <i class="bi bi-info-circle"></i>
-          Los precios mostrados son <strong>ejemplos referenciales</strong> y pueden variar.
+          Los precios mostrados son referenciales y pueden variar.
           La disponibilidad y el precio final se confirman por WhatsApp.
         </p>
       </div>
@@ -209,81 +208,6 @@
       </div>
     </section>
 
-    <!-- ============ CÓDIGO QR ============ -->
-    <section class="section qr-section" id="qr">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">CÓDIGO QR OFICIAL</span>
-          <h2>Genera y descarga tu QR</h2>
-          <p>Crea el código QR con la URL pública de la página, descárgalo en PNG o SVG y colócalo en carteles, tarjetas, bolsas o mostradores.</p>
-        </div>
-
-        <div class="row g-4 align-items-start">
-          <div class="col-lg-5 reveal">
-            <div class="qr-panel h-100">
-              <div class="qr-warning" id="qrWarning">
-                <i class="bi bi-exclamation-triangle-fill"></i>
-                <span>No generes el QR definitivo con <code>localhost</code>, <code>127.0.0.1</code> ni archivos locales. Publica la página primero y pega aquí la URL pública.</span>
-              </div>
-
-              <label for="qrUrl" class="form-label fw-semibold">URL pública de la página</label>
-              <input type="url" class="form-control form-control-lg" id="qrUrl"
-                     placeholder="https://www.tu-dominio.com/ferreteria-zelaya"
-                     autocomplete="off" spellcheck="false">
-              <div class="form-text">Ejemplo válido: <code>https://tusitio.github.io/ferreteria-zelaya/</code></div>
-
-              <div class="form-check form-switch my-3">
-                <input class="form-check-input" type="checkbox" id="qrLogo" checked>
-                <label class="form-check-label" for="qrLogo">Incluir logotipo en el centro</label>
-              </div>
-
-              <div class="mb-3">
-                <label for="qrSize" class="form-label fw-semibold">Resolución PNG</label>
-                <select class="form-select" id="qrSize">
-                  <option value="1024">1024 × 1024 px (web)</option>
-                  <option value="2048" selected>2048 × 2048 px (impresión)</option>
-                  <option value="4096">4096 × 4096 px (alta resolución)</option>
-                </select>
-              </div>
-
-              <div class="d-grid gap-2">
-                <button type="button" class="btn btn-danger btn-lg" id="qrGenerate">
-                  <i class="bi bi-qr-code"></i> GENERAR CÓDIGO QR
-                </button>
-                <button type="button" class="btn btn-dark" id="qrDownloadPng" disabled>
-                  <i class="bi bi-download"></i> Descargar PNG
-                </button>
-                <button type="button" class="btn btn-outline-dark" id="qrDownloadSvg" disabled>
-                  <i class="bi bi-download"></i> Descargar SVG
-                </button>
-                <button type="button" class="btn btn-link btn-sm" id="qrDemo">
-                  Probar con URL de ejemplo
-                </button>
-              </div>
-
-              <div id="qrStatus" class="qr-status mt-3" role="status" aria-live="polite"></div>
-            </div>
-          </div>
-
-          <div class="col-lg-7 reveal">
-            <div class="qr-preview">
-              <div class="qr-preview-header">
-                <span><i class="bi bi-eye"></i> Vista previa</span>
-                <span class="qr-badge" id="qrModeBadge">Sin generar</span>
-              </div>
-              <div class="qr-canvas-wrap">
-                <canvas id="qrCanvas" width="600" height="600" aria-label="Vista previa del código QR"></canvas>
-                <div id="qrPlaceholder" class="qr-placeholder">
-                  <i class="bi bi-qr-code"></i>
-                  <p>Ingresa la URL pública y pulsa <strong>Generar código QR</strong></p>
-                </div>
-              </div>
-              <p class="qr-tip"><i class="bi bi-lightbulb"></i> Se usa corrección de errores alta para que el logotipo no afecte la lectura.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ============ FOOTER ============ -->
@@ -317,9 +241,7 @@
   </a>
 
   <script src="js/vendor/bootstrap.bundle.min.js"></script>
-  <script src="js/vendor/qrcode-generator.js"></script>
   <script src="js/config.js"></script>
-  <script src="js/logo-data.js"></script>
   <script src="js/whatsapp.js"></script>
   <script src="js/productos.js"></script>
   <script src="js/main.js"></script>

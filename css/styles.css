@@ -376,13 +376,13 @@ a {
   margin-bottom: 16px;
 }
 
-.price-badge small {
-  display: block;
-  font-size: 0.62rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: #B71C1C;
-  font-weight: 800;
+.product-brand {
+  display: inline-block;
+  color: var(--red-dark);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  margin: 0 0 8px;
 }
 
 .btn-consulta {
@@ -596,101 +596,6 @@ a {
   padding: 8px 14px;
   font-weight: 800;
   font-size: 0.88rem;
-}
-
-/* ---------- QR ---------- */
-.qr-panel {
-  background: var(--gray);
-  border-radius: 20px;
-  padding: 26px;
-}
-
-.qr-warning {
-  display: flex;
-  gap: 10px;
-  background: #FFF8E1;
-  border-left: 4px solid #FFA000;
-  border-radius: 9px;
-  padding: 12px 14px;
-  color: #6D4C00;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  margin-bottom: 22px;
-}
-
-.qr-warning i { color: #F57C00; }
-.qr-warning code { background: rgba(0, 0, 0, 0.06); padding: 1px 4px; border-radius: 4px; }
-
-.qr-status {
-  font-size: 0.88rem;
-  min-height: 22px;
-}
-
-.qr-status.ok { color: #2E7D32; font-weight: 800; }
-.qr-status.err { color: var(--red); font-weight: 800; }
-
-.qr-preview {
-  background: var(--black);
-  color: var(--white);
-  border-radius: 24px;
-  padding: 24px;
-}
-
-.qr-preview-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-weight: 800;
-  margin-bottom: 18px;
-}
-
-.qr-badge {
-  background: rgba(255, 255, 255, 0.13);
-  border-radius: 999px;
-  padding: 6px 13px;
-  font-size: 0.74rem;
-  font-weight: 700;
-}
-
-.qr-canvas-wrap {
-  position: relative;
-  background: var(--white);
-  border-radius: 18px;
-  padding: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 360px;
-}
-
-#qrCanvas {
-  display: block;
-  width: 100%;
-  max-width: 430px;
-  height: auto;
-}
-
-.qr-placeholder {
-  position: absolute;
-  inset: 22px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: #9AA0A6;
-}
-
-.qr-placeholder i {
-  font-size: 4rem;
-  color: #CDD1D5;
-  margin-bottom: 12px;
-}
-
-.qr-tip {
-  color: #BDBDBD;
-  font-size: 0.82rem;
-  margin: 16px 0 0;
 }
 
 /* ---------- FOOTER ---------- */
