@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#C62828">
+  <meta name="description" content="Ferretería Zelaya. Todo lo que necesitas para construir. Productos para construcción, reparación y mantenimiento en San Sebastián Salitrillo, Santa Ana. Escríbenos por WhatsApp.">
+  <title>Ferretería Zelaya | Todo lo que necesitas para construir</title>
+
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <img src="img/logo.png" alt="Logo de Ferretería Zelaya" width="42" height="42">
+        <span class="brand-text">Ferretería <strong>Zelaya</strong></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+              aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#qr">Código QR</a></li>
+        </ul>
+        <a id="navWhatsapp" class="btn btn-danger btn-sm ms-lg-3 nav-wa" href="#">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ HERO / BIENVENIDA ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="container position-relative hero-content">
+        <img class="hero-logo reveal" src="img/logo.png" alt="Logo de Ferretería Zelaya" width="104" height="104">
+        <p class="hero-kicker reveal">San Sebastián Salitrillo · Santa Ana</p>
+        <h1 class="reveal">FERRETERÍA <span>ZELAYA</span></h1>
+        <p class="hero-slogan reveal">Todo lo que necesitas para construir</p>
+        <p class="hero-lead reveal">
+          Encuentra herramientas, materiales y soluciones para tus proyectos de construcción,
+          reparación y mantenimiento. Estamos listos para ayudarte.
+        </p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start reveal hero-actions">
+          <a id="heroWhatsapp" class="btn btn-whatsapp btn-lg" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-whatsapp"></i> CONTÁCTANOS POR WHATSAPP
+          </a>
+          <a class="btn btn-outline-light btn-lg btn-explorar" href="#productos">
+            <i class="bi bi-grid-3x3-gap"></i> EXPLORAR PRODUCTOS
+          </a>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#productos" aria-label="Desplazarse a productos">
+        <i class="bi bi-chevron-double-down"></i>
+      </a>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="section section-light" id="productos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">NUESTRO CATÁLOGO</span>
+          <h2>Productos para cada proyecto</h2>
+          <p>Explora por categoría y escríbenos por WhatsApp para consultar disponibilidad y precios.</p>
+        </div>
+
+        <div class="catalog-tools reveal">
+          <div class="filtros" id="filtros" role="group" aria-label="Filtrar productos por categoría"></div>
+          <a id="quoteBtn" class="btn btn-danger btn-cotizar" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-currency-dollar"></i> SOLICITAR COTIZACIÓN
+          </a>
+        </div>
+
+        <div class="row g-4" id="productosGrid"></div>
+
+        <p class="product-note reveal">
+          <i class="bi bi-info-circle"></i>
+          Los precios mostrados son <strong>ejemplos referenciales</strong> y pueden variar.
+          La disponibilidad y el precio final se confirman por WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CTA COTIZACIÓN ============ -->
+    <section class="cta-band" id="cotizacion">
+      <div class="container text-center reveal">
+        <span class="cta-icon"><i class="bi bi-chat-square-dots"></i></span>
+        <h2>¿Necesitas una cotización?</h2>
+        <p>Dinos qué estás buscando y te respondemos por WhatsApp a la brevedad.</p>
+        <a id="ctaWhatsapp" class="btn btn-light btn-lg btn-cta" href="#" target="_blank" rel="noopener noreferrer">
+          <i class="bi bi-whatsapp"></i> SOLICITAR COTIZACIÓN AHORA
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <span class="eyebrow">SOBRE NOSOTROS</span>
+            <h2>Soluciones para construir, reparar y mantener</h2>
+            <p class="about-text">
+              En <strong>Ferretería Zelaya</strong> ofrecemos productos y soluciones para construcción,
+              reparación y mantenimiento. Nuestro objetivo es que encuentres lo que necesitas
+              de forma rápida y sencilla.
+            </p>
+            <p class="about-text">
+              Atendemos en <strong id="aboutAddress">Polígono 18, San Sebastián Salitrillo, Santa Ana</strong>
+              y puedes escribirnos directamente por WhatsApp para cualquier consulta.
+            </p>
+            <ul class="about-list">
+              <li><i class="bi bi-check-circle-fill"></i> Herramientas y materiales de construcción</li>
+              <li><i class="bi bi-check-circle-fill"></i> Electricidad, fontanería, pinturas y más</li>
+              <li><i class="bi bi-check-circle-fill"></i> Atención personalizada por WhatsApp</li>
+            </ul>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="about-image-wrap">
+              <img class="about-image" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80"
+                   alt="Obra y herramientas de construcción" loading="lazy">
+              <div class="about-badge">
+                <i class="bi bi-wrench-adjustable-circle"></i>
+                <span>Construcción · Reparación · Mantenimiento</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section section-light" id="contacto">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">CONTACTO</span>
+          <h2>Estamos a un clic de distancia</h2>
+          <p>Escríbenos o visítanos. La forma más rápida de contactarnos es WhatsApp.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card h-100">
+              <span class="contact-icon"><i class="bi bi-whatsapp"></i></span>
+              <h3>WhatsApp</h3>
+              <p id="contactWhatsappNumber" class="contact-value">+503 7045 5139</p>
+              <p class="contact-label">Respuesta rápida a tus consultas</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card h-100">
+              <span class="contact-icon"><i class="bi bi-telephone-fill"></i></span>
+              <h3>Teléfono</h3>
+              <p id="contactPhone" class="contact-value">+503 7045 5139</p>
+              <p class="contact-label">Llamadas y WhatsApp</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card h-100">
+              <span class="contact-icon"><i class="bi bi-geo-alt-fill"></i></span>
+              <h3>Dirección</h3>
+              <p id="contactAddress" class="contact-value">Polígono 18, San Sebastián Salitrillo, Santa Ana</p>
+              <a id="mapsLink" class="contact-link" href="#" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-map"></i> Ver en Google Maps
+              </a>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card h-100">
+              <span class="contact-icon"><i class="bi bi-clock-fill"></i></span>
+              <h3>Horario de atención</h3>
+              <p id="contactHours" class="contact-value">Domingo a viernes, 7:00 a.m. a 5:00 p.m.</p>
+              <p class="contact-label">Sábado: no indicado</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card h-100">
+              <span class="contact-icon"><i class="bi bi-share-fill"></i></span>
+              <h3>Redes sociales</h3>
+              <div id="socialLinks" class="social-links"></div>
+              <p class="contact-label">Por ahora solo WhatsApp</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="contact-card contact-cta h-100">
+              <span class="contact-icon"><i class="bi bi-chat-dots-fill"></i></span>
+              <h3>¿Listo para escribirnos?</h3>
+              <p class="contact-label">Una conversación, una solución.</p>
+              <a id="contactWhatsapp" class="btn btn-whatsapp w-100 mt-2" href="#" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-whatsapp"></i> INICIAR CONVERSACIÓN
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓDIGO QR ============ -->
+    <section class="section qr-section" id="qr">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">CÓDIGO QR OFICIAL</span>
+          <h2>Genera y descarga tu QR</h2>
+          <p>Crea el código QR con la URL pública de la página, descárgalo en PNG o SVG y colócalo en carteles, tarjetas, bolsas o mostradores.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-5 reveal">
+            <div class="qr-panel h-100">
+              <div class="qr-warning" id="qrWarning">
+                <i class="bi bi-exclamation-triangle-fill"></i>
+                <span>No generes el QR definitivo con <code>localhost</code>, <code>127.0.0.1</code> ni archivos locales. Publica la página primero y pega aquí la URL pública.</span>
+              </div>
+
+              <label for="qrUrl" class="form-label fw-semibold">URL pública de la página</label>
+              <input type="url" class="form-control form-control-lg" id="qrUrl"
+                     placeholder="https://www.tu-dominio.com/ferreteria-zelaya"
+                     autocomplete="off" spellcheck="false">
+              <div class="form-text">Ejemplo válido: <code>https://tusitio.github.io/ferreteria-zelaya/</code></div>
+
+              <div class="form-check form-switch my-3">
+                <input class="form-check-input" type="checkbox" id="qrLogo" checked>
+                <label class="form-check-label" for="qrLogo">Incluir logotipo en el centro</label>
+              </div>
+
+              <div class="mb-3">
+                <label for="qrSize" class="form-label fw-semibold">Resolución PNG</label>
+                <select class="form-select" id="qrSize">
+                  <option value="1024">1024 × 1024 px (web)</option>
+                  <option value="2048" selected>2048 × 2048 px (impresión)</option>
+                  <option value="4096">4096 × 4096 px (alta resolución)</option>
+                </select>
+              </div>
+
+              <div class="d-grid gap-2">
+                <button type="button" class="btn btn-danger btn-lg" id="qrGenerate">
+                  <i class="bi bi-qr-code"></i> GENERAR CÓDIGO QR
+                </button>
+                <button type="button" class="btn btn-dark" id="qrDownloadPng" disabled>
+                  <i class="bi bi-download"></i> Descargar PNG
+                </button>
+                <button type="button" class="btn btn-outline-dark" id="qrDownloadSvg" disabled>
+                  <i class="bi bi-download"></i> Descargar SVG
+                </button>
+                <button type="button" class="btn btn-link btn-sm" id="qrDemo">
+                  Probar con URL de ejemplo
+                </button>
+              </div>
+
+              <div id="qrStatus" class="qr-status mt-3" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="qr-preview">
+              <div class="qr-preview-header">
+                <span><i class="bi bi-eye"></i> Vista previa</span>
+                <span class="qr-badge" id="qrModeBadge">Sin generar</span>
+              </div>
+              <div class="qr-canvas-wrap">
+                <canvas id="qrCanvas" width="600" height="600" aria-label="Vista previa del código QR"></canvas>
+                <div id="qrPlaceholder" class="qr-placeholder">
+                  <i class="bi bi-qr-code"></i>
+                  <p>Ingresa la URL pública y pulsa <strong>Generar código QR</strong></p>
+                </div>
+              </div>
+              <p class="qr-tip"><i class="bi bi-lightbulb"></i> Se usa corrección de errores alta para que el logotipo no afecte la lectura.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-3">
+            <img src="img/logo.png" alt="Logo de Ferretería Zelaya" width="52" height="52">
+            <div>
+              <h5 class="mb-0">Ferretería Zelaya</h5>
+              <small>Todo lo que necesitas para construir</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a id="footerWhatsapp" class="btn btn-outline-light btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-whatsapp"></i> Escríbenos
+          </a>
+          <p class="footer-copy mt-3 mb-0">© <span id="year"></span> Ferretería Zelaya. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BOTÓN FLOTANTE DE WHATSAPP ============ -->
+  <a id="floatWhatsapp" class="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer"
+     aria-label="Contactar a Ferretería Zelaya por WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="whatsapp-float-label">Chatear</span>
+  </a>
+
+  <script src="js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/vendor/qrcode-generator.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/logo-data.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/productos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
